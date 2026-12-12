@@ -1,0 +1,16 @@
+name: micropath
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - entrez-direct
+  - sra-tools
+  - pigz
+  - seqkit
+  - fastqc
+  - fastp
+  - multiqc
+  - bowtie2
+  - samtools
+  - kraken2
+  - krona
