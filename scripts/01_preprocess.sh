@@ -9,10 +9,10 @@ set -euo pipefail
 
 # ------------------------------------------- #
 
-Data_dir="/Users/andreapassetti/MicroPath/Data"
+Data_dir="$HOME/MicroPath/Data"
 fastq_dir="$Data_dir/fastq_files"
 QC_dir="$Data_dir/Reports"
-Ref_dir="/Users/andreapassetti/Reference"
+Ref_dir="$HOME/Reference"
 Human_Reference="$Ref_dir/T2T_CHM13/ncbi_dataset/data/GCF_009914755.1/GCF_009914755.1_T2T-CHM13v2.0_genomic.fna"
 unmapped_reads_dir="$Data_dir/unmapped_reads"
 mapped_reads_dir="$Data_dir/mapped_reads"
@@ -20,14 +20,15 @@ stamtools_stats_dir="$QC_dir/samtools_stats"
 
 threads=8
 
+mkdir -p "$Data_dir"
 mkdir -p "$QC_dir/qc_reports"
 mkdir -p "$QC_dir/multiqc_reports"
+mkdir -p "$fastq_dir"
 mkdir -p "$unmapped_reads_dir"
 mkdir -p "$mapped_reads_dir"
 mkdir -p "$Ref_dir/T2T_CHM13_index"
 mkdir -p "$stamtools_stats_dir"
 
-if false; then
 # Get statistics from the fastq files with SeqKit
 echo "Getting statistics from the fastq files with SeqKit..."
 seqkit stats "$fastq_dir"/*.fastq.gz > "$QC_dir/qc_reports/seqkit_stats.txt"
@@ -69,7 +70,7 @@ for fastq in "$fastq_dir"/*_trimmed.fastq.gz; do
         --un "$unmapped_reads_dir/${sample}_unmapped_reads.fastq.gz" \
         -S "$mapped_reads_dir/${sample}_mapped_reads.sam"
 done
-fi
+
 # Gather stats of SAM files
 echo "Gathering stats of SAM files..."
 for sam_file in "$mapped_reads_dir"/*.sam; do
