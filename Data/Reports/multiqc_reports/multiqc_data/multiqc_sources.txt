@@ -1,0 +1,16 @@
+Module	Section	Sample Name	Source
+SeqKit	stats	SRR2638108	/home/andrea/MicroPath/Data/Reports/qc_reports/seqkit_stats.txt
+SeqKit	stats	SRR2638110	/home/andrea/MicroPath/Data/Reports/qc_reports/seqkit_stats.txt
+SeqKit	stats	SRR2638111	/home/andrea/MicroPath/Data/Reports/qc_reports/seqkit_stats.txt
+SeqKit	stats	SRR2638112	/home/andrea/MicroPath/Data/Reports/qc_reports/seqkit_stats.txt
+SeqKit	stats	SRR2638113	/home/andrea/MicroPath/Data/Reports/qc_reports/seqkit_stats.txt
+fastp	all_sections	SRR2638108	/home/andrea/MicroPath/Data/Reports/qc_reports/SRR2638108_fastp.json
+fastp	all_sections	SRR2638110	/home/andrea/MicroPath/Data/Reports/qc_reports/SRR2638110_fastp.json
+fastp	all_sections	SRR2638111	/home/andrea/MicroPath/Data/Reports/qc_reports/SRR2638111_fastp.json
+fastp	all_sections	SRR2638112	/home/andrea/MicroPath/Data/Reports/qc_reports/SRR2638112_fastp.json
+fastp	all_sections	SRR2638113	/home/andrea/MicroPath/Data/Reports/qc_reports/SRR2638113_fastp.json
+FastQC	all_sections	SRR2638108	/home/andrea/MicroPath/Data/Reports/qc_reports/SRR2638108_trimmed_fastqc.zip
+FastQC	all_sections	SRR2638110	/home/andrea/MicroPath/Data/Reports/qc_reports/SRR2638110_trimmed_fastqc.zip
+FastQC	all_sections	SRR2638111	/home/andrea/MicroPath/Data/Reports/qc_reports/SRR2638111_fastqc.zip
+FastQC	all_sections	SRR2638112	/home/andrea/MicroPath/Data/Reports/qc_reports/SRR2638112_fastqc.zip
+FastQC	all_sections	SRR2638113	/home/andrea/MicroPath/Data/Reports/qc_reports/SRR2638113_fastqc.zip
